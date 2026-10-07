@@ -8,7 +8,7 @@
 
 ```json
 {
-  "message_id": "DA-N-05-A72C591F00000003"
+  "device_id": "DA-N-05-A72C591F00000003"
 }
 ```
 
