@@ -14,7 +14,7 @@
 **Пример:**
 ```json
 {
-  "message_id": "A72C591F00000003"
+  "clinical_episode_end_reason": "2"
 }
 ```
 
