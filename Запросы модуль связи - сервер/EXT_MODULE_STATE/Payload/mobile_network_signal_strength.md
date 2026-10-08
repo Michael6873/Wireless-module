@@ -3,12 +3,12 @@
 
 | Тип данных <br>на ESP32 | Формат <br>передачи | Размер при <br>передаче |
 | ----------------------- | ------------------- | ----------------------- |
-| uint8_t                 | string              | float                   |
+| uint8_t                 | uint8_t             | 1 байт                  |
 
 
 **Пример:**
 ```json
 {
-  "mobile_network_signal_strength": "70"
+  "mobile_network_signal_strength": 70
 }
 ```
