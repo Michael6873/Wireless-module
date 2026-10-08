@@ -6,8 +6,8 @@
     "timestamp": "20260710T175532"
   },
   "PAYLOAD": {
-	"battery_level_percent": "94",
-	"battery_status": "2"
+	"battery_level_percent": 94,
+	"battery_status": 2
   }
 }
 ```
