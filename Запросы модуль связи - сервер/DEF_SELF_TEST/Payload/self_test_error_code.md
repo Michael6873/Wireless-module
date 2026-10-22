@@ -6,7 +6,7 @@
 | uint32_t                | string              | 2 байта                 |
 
 
-
+![[Pasted image 20261022151541.png]]
 **Пример:**
 ```json
 {
